@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "projectName": "indy-hoods-platform",
+  "clientOrOwner": "Indy Hoods, LLC (Nancy Guzman, Founder & CEO — Indianapolis, IN)",
+  "projectType": "client",
+  "repositoryMode": "single-repo",
+  "topologyPreset": "single-web",
+  "supportedPresets": [
+    "single-web",
+    "two-webs",
+    "single-mobile",
+    "two-mobiles",
+    "web-and-mobile",
+    "full-ecosystem"
+  ],
+  "surfaces": [
+    {
+      "id": "web",
+      "kind": "web",
+      "path": ".",
+      "stack": "React 19 + TypeScript + Vite 8 + Tailwind CSS 4 (HashRouter)",
+      "purpose": "Sitio público bilingüe (EN/ES), Configurador Visual 2D de Campanas y CFM (/hood-builder), Catálogo de Equipos/Repuestos (/catalog) y Panel Admin privado estilo Jira (/#/admin)."
+    }
+  ],
+  "sharedPackages": [],
+  "dataAndInfra": {
+    "database": "localStorage (prototipo) -> Firebase Firestore Spark ($0/mo en producción)",
+    "auth": "TBD (Firebase Auth para /admin en producción)",
+    "hostingWeb": "GitHub Pages (https://uanify.github.io/indy-hoods-platform/)",
+    "mobileStores": []
+  },
+  "externalSiblingRepos": [
+    "https://github.com/Uanify/propuesta-indy-hoods"
+  ]
+}

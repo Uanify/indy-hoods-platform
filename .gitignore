@@ -1,5 +1,58 @@
+# Dependencias y paquetes
 node_modules
+node_modules/
+.pnp
+.pnp.js
+vendor/
+Pods/
+.dart_tool/
+.pub-cache/
+.pub/
+
+# Builds Web / Backend
+.next/
+out/
 dist
-.DS_Store
+dist/
+build/
+.turbo/
+.vercel/
+.netlify/
+coverage/
+
+# Builds Mobile (Flutter / React Native / Android / iOS)
+**/android/.gradle/
+**/android/app/build/
+**/android/local.properties
+**/ios/Pods/
+**/ios/build/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+*.ipa
+*.apk
+*.aab
+*.dSYM.zip
+*.dSYM
+
+# Secretos, Variables de Entorno y Firmas (CRÍTICO — JAMÁS COMMITEAR)
 .env
 .env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+
+# Respaldos locales de sesiones IA / IDEs personales
+_contexto_migracion_*/
+.claude/settings.local.json
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

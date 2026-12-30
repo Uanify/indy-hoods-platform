@@ -1,6 +1,10 @@
 @import "tailwindcss";
 
 :root {
+  --indy-canvas: #ffffff;
+  --indy-surface: #f4f5f7;
+  --indy-border: #e4e4e7;
+  --indy-muted: #52525b;
   --indy-red: #ec2637;
   --indy-red-dark: #c81928;
   --indy-amber: #f28d35;
@@ -9,6 +13,29 @@
   --indy-charcoal: #16161a;
   --indy-steel: #f4f5f7;
   --indy-ink: #121316;
+  --indy-success: #15803d;
+  --indy-danger: #be123c;
+  --indy-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Accessible keyboard focus rings (WCAG AA) */
+:focus-visible {
+  outline: 2px solid var(--indy-red);
+  outline-offset: 2px;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 html {
